@@ -1,1 +1,5 @@
-Welcome to the redeco-wiki wiki!
+Welcome to the redeco wiki!
+
+wip
+
+coming soon
